@@ -12,6 +12,10 @@
 Babak Shahbaba, Lingge Li, Forest Agostinelli, Mansi Saraf, Keiland W. Cooper, Derenik Haghverdian, Gabriel A. Elias, Pierre Baldi, Norbert J. Fortin. "Hippocampal ensembles represent sequential relationships among an extended sequence of nonspatial events". *Nature Communications* 13, 787 (2022).
 DOI: [10.1038/s41467-022-28057-6](https://doi.org/10.1038/s41467-022-28057-6). Europe PMC: [PMC8825855](https://europepmc.org/article/PMC/PMC8825855).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 Source data workbook `41467_2022_28057_MOESM4_ESM.xlsx`, sheet `Suppl. Fig. 7c`: a header "Reconstructed time accuracy" over four columns, `Halves`, `Quarters`, `Odd/Even` and `Leave-one-out`, with 54, 50, 54 and 55 values (sheet rows 3-56, 3-52, 3-56, 3-57). The transcription is `Suppl_Fig_7c_Reconstructed_time_accuracy.csv`; the cell values are stored as 15-significant-digit numbers.
@@ -167,7 +171,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by NIH (awards R01-MH115697, R01-DC017687, and T32-DC010775), NSF (awards CAREER IOS-1150292, DGE-1839285, and BCS-1439267), and the Whitehall Foundation (award 2010-05-84)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
